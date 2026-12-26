@@ -296,6 +296,12 @@ local groupBuffs = WCSW.isEra or WCSW.isTBC or WCSW.isForever   -- the clients w
 function WL.News()
 	return {
 		{
+			version = "1.0.1", title = L["This update"],
+			lines = {
+				L["Marked for retail 12.1.7, so it's no longer listed as out of date"],
+			},
+		},
+		{
 			version = "1.0.0", title = L["New since 2007"],
 			lines = {
 				L["Three looks, Suite dark, Blizzard classic and Flat modern, with your own colours"],

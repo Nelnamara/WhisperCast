@@ -2,7 +2,7 @@
 
 Your group whispers you a word like **motw**, **fort** or **kings**. The spell joins a queue on them, and one key casts it. No targeting, no hunting through raid frames: whoever asked is next, and the key knows who that is.
 
-A fresh rewrite of Valconeye's WhisperCast, the raid buff addon last updated in 2007. One download covers Retail 12.1.5, MoP Classic 5.5.4, TBC Anniversary 2.5.6, Classic Era 1.15.9 and WoW: Forever 1.60.1, and each client has its own spell list.
+A fresh rewrite of Valconeye's WhisperCast, the raid buff addon last updated in 2007. One download covers Retail 12.1.7, MoP Classic 5.5.4, TBC Anniversary 2.5.6, Classic Era 1.15.9 and WoW: Forever 1.60.1, and each client has its own spell list.
 
 **Only you need it.** Your groupmates just whisper. They don't need the addon, and the replies they get are ordinary whispers.
 

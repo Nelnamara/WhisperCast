@@ -5,7 +5,7 @@ key casts it. Standalone; CooldownCollaborator shows its queue on an Asks tab (C
 
 - Start with `docs/DESIGN_HANDOFF.md` (governs every visual change), `docs/SCOPE.md` (the owner's look picks and
   notes, word for word), `docs/BUILD_PLAN.md`, and THE CONTRACT block at the top of `Core.lua`.
-- Five clients from one folder, six TOCs (Era 11509, TBC 20506, MoP 50504, Retail 120105, Forever 16001 twice);
+- Five clients from one folder, six TOCs (Era 11509, TBC 20506, MoP 50504, Retail 120107, Forever 16001 twice);
   `Libs\LibEditMode\embed.xml` in every TOC except `_Vanilla`. Libraries copied from cdtl3-dev.
 - Files: Core (object, settings, modules, callbacks, slash) · Data (spells per client and class, ranks, words,
   `D.priority` for shared words) · Engine (queue, matching, replies, chat filters, ranks, combat arming) · API ·

@@ -1,6 +1,6 @@
 # WhisperCast: Second Wind
 
-> **WoW:** Retail 12.1.5 · MoP Classic 5.5.4 · TBC Anniversary 2.5.6 · Classic Era 1.15.9 · WoW: Forever 1.60.1 · **Author:** Nelnamara
+> **WoW:** Retail 12.1.7 · MoP Classic 5.5.4 · TBC Anniversary 2.5.6 · Classic Era 1.15.9 · WoW: Forever 1.60.1 · **Author:** Nelnamara
 
 Your group whispers you a word like `motw`, `fort` or `kings`. The spell joins a queue on them, and one key casts
 it. No targeting, no hunting through raid frames: whoever asked is next, and the key knows who that is.
@@ -93,7 +93,7 @@ on.
 
 ## Requirements and limits
 
-- One of: WoW Retail 12.1.5, MoP Classic 5.5.4, TBC Anniversary 2.5.6, Classic Era 1.15.9 or WoW: Forever 1.60.1.
+- One of: WoW Retail 12.1.7, MoP Classic 5.5.4, TBC Anniversary 2.5.6, Classic Era 1.15.9 or WoW: Forever 1.60.1.
 - No other addons needed. Masque and CooldownCollaborator are optional.
 - **Every cast takes your key press.** Blizzard doesn't let an addon cast by itself, and that has been true since
   TBC.

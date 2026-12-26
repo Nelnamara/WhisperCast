@@ -798,8 +798,9 @@ do
 		check("demo: step 3 names the key", win.demo.steps[3]:GetText() == "3  You press " .. (WCSW:CastKey() or "F"), win.demo.steps[3]:GetText())
 		WL:Select("news")
 		check("welcome: What's new tab", win.pages.news:IsShown() and not win.pages.welcome:IsShown())
-		check("welcome: eight lines new since 2007", #win.pages.news.lines == 8, #win.pages.news.lines)
-		local groups = (win.pages.news.lines[2]:GetText() or ""):find("group buff") ~= nil
+		check("welcome: this update's line, then eight new since 2007", #win.pages.news.lines == 9
+			and win.pages.news.heads[1]:GetText():find(WCSW.version, 1, true) ~= nil, #win.pages.news.lines)
+		local groups = (win.pages.news.lines[3]:GetText() or ""):find("group buff") ~= nil
 		check("welcome: group buff line only where group buffs exist", groups == (WCSW.isEra or WCSW.isTBC or WCSW.isForever or false))
 		WL:Select("story")
 		check("welcome: the story tab", win.pages.story:IsShown() and (win.pages.story.text:GetText() or ""):find("Nelnamara") ~= nil)

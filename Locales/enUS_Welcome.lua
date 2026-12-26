@@ -26,6 +26,8 @@ L["You press %s"] = true
 L["WELCOME_STORY"] = "WhisperCast was a crucial addon for Vanilla raiders, made by Valconeye in 2005. Druids and Paladins specifically made great use of this addon, needing to buff a 40 man raid was a time consuming and often inefficient process. WhisperCast helped put ownership in a player's needed raid buffs also on the player. Arriving late, after a partial wipe, simply whispering paw to a Druid would autocast Mark of the Wild. With Wow v2.0.0 TBC, brought new limitations on auto casting and in 2007 the addon became unmaintained.\n\nSecond Wind is a fresh rewrite: none of the old code, all of the old idea, the same trigger words and /wc now on Classic era, TBC, Mists, Retail and Forever. I made this in an effort to help bring some of that helpful utility to an overwhelming process for a learning player. I hope this Forever is as fun a ride for us Vanilla gave us.\n\n~Nelnamara"
 
 -- What's new
+L["This update"] = true
+L["Marked for retail 12.1.7, so it's no longer listed as out of date"] = true
 L["New since 2007"] = true
 L["Three looks, Suite dark, Blizzard classic and Flat modern, with your own colours"] = true
 L["Next up, big, then the rest grouped by spell; one group buff when two in a party ask"] = true
