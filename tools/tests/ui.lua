@@ -784,6 +784,9 @@ do
 		WCSW.freshInstall = false
 		G.lastSeen = "0.9.0"
 		check("welcome: an update is due What's new", WL.DueAtLogin() == "news")
+		G.lastSeen = WCSW.version:match("^%d+%.%d+") .. ".99"
+		check("welcome: a patch release opens nothing", WL.DueAtLogin() == nil)
+		G.lastSeen = "0.9.0"
 		WCSW.slash.welcome("")
 		local win = _G.WhisperCastSWWelcome
 		check("welcome: /wc welcome opens it", win ~= nil and win:IsShown())

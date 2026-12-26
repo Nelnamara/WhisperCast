@@ -870,10 +870,12 @@ function WL:Init()
 	WCSW:AddSlash("tour", function() WL:StartTour(true) end, L["the three-step setup tour"])
 end
 
--- what to open at login: "welcome" (a first install), "news" (an update) or nil
+-- what to open at login: "welcome" (a first install), "news" (an update) or nil. A patch release (1.0.x) adds
+-- its line to What's new without opening the window, as CooldownCollaborator and CDTL3 do.
+local function Release(version) return tostring(version):match("^%d+%.%d+") end
 function WL.DueAtLogin()
 	if WCSW.freshInstall then return "welcome" end
-	if G().lastSeen ~= WCSW.version then return "news" end
+	if Release(G().lastSeen) ~= Release(WCSW.version) then return "news" end
 	return nil
 end
 
